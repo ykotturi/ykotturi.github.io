@@ -410,7 +410,7 @@ Yasmine Kotturi, TJ Johnson, Michael Skirpan, Sarah E Fox, Jeffrey P Bigham, Amy
   </a>
   <a class="news-item" href="https://www.mozillafoundation.org/en/responsible-computing-challenge/" target="_blank" rel="noopener">
     <span class="news-logo"><img src="/images/mozilla-logo.png" alt="Mozilla"></span>
-    <span class="news-text"><span class="news-date">September 2026</span>Awarded a <em>Mozilla Responsible Computing Challenge</em> grant to reimagine computing ethics curriculum around the everyday ethical dilemmas technologists face, as PI with co-PIs Julie Sayo and Sanorita Dey at UMBC</span>
+    <span class="news-text"><span class="news-date">September 2026</span>I received a <em>Mozilla Responsible Computing Challenge</em> grant to reimagine computing ethics curriculum around the everyday ethical dilemmas technologists face, as PI with co-PIs Julie Sayo and Sanorita Dey at UMBC</span>
   </a>
   <a class="news-item" href="https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/" target="_blank" rel="noopener">
     <span class="news-logo"><img src="/images/mit-tech-review.png" alt="MIT Technology Review"></span>
