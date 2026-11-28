@@ -65,7 +65,7 @@ author_profile: true
   .zine-card-cover {
     aspect-ratio: 3 / 4;
     overflow: hidden;
-    background-color: #000;
+    background-color: #e9ecef;
   }
   
   .zine-card-cover img {
