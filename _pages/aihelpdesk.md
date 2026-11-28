@@ -133,8 +133,8 @@ excerpt: "Free, one-on-one AI and tech support for Baltimore's small and minorit
     <p>Our <em>"Ask me anything about AI"</em> table at SMBA&amp;D's entrepreneurial outreach event on November 5, 2026.</p>
     <div class="ahd-carousel" aria-roledescription="carousel" aria-label="Photos from SMBA&amp;D's entrepreneurial outreach event">
       <div class="ahd-slides" tabindex="0">
-        <figure class="ahd-slide"><img src="/images/ahd-event-1.jpg" alt="Marjory and Qi talking with a business owner at the AI Help Desk table" loading="lazy"></figure>
         <figure class="ahd-slide"><img src="/images/ahd-event-2.jpg" alt="Qi answering a business owner's questions beside an &quot;Ask Me Anything About AI&quot; sign while another attendee works on a laptop" loading="lazy"></figure>
+        <figure class="ahd-slide"><img src="/images/ahd-event-1.jpg" alt="Marjory and Qi talking with a business owner at the AI Help Desk table" loading="lazy"></figure>
         <figure class="ahd-slide"><img src="/images/ahd-event-3.jpg" alt="The outreach event floor with resource tables, with business owners gathered at the AI Help Desk table" loading="lazy"></figure>
       </div>
       <button class="ahd-nav ahd-prev" type="button" aria-label="Previous photo">&#8249;</button>
