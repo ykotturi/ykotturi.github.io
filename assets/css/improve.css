@@ -32,10 +32,8 @@ hr {
 .projects-item
 {
     display: flex;
-    padding: 10px;
-    border: 1px solid #eee;
-    padding: 12px;
-    border-radius: 10px;
+    padding: 12px 0px;
+    margin-bottom: 12px;
 }
 .projects-item .thumb{
     width: 350px;
@@ -285,7 +283,7 @@ display: none;
     .home-pubs .projects-item {
         flex-wrap: nowrap;
         align-items: flex-start;
-        padding: 16px;
+        padding: 12px 0px;
     }
     .home-pubs .projects-item .thumb {
         flex: 0 0 clamp(150px, 26%, 200px);
@@ -391,4 +389,8 @@ display: none;
 .home-news .talk-list .talk-date {
     color: #8a96a0;
     white-space: nowrap;
+}
+/* The hidden <hr> elements between publications add uneven gaps; remove them from the layout */
+.home-pubs hr {
+    display: none;
 }
