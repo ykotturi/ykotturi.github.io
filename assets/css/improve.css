@@ -369,27 +369,11 @@ display: none;
 .news-list div.news-item:hover .news-text {
     color: inherit;
 }
-/* Talks list in the home page news column: one line per talk, "Series, Institution, Date" */
-.home-news .home-news__heading--talks {
-    margin-top: 28px;
+/* Talk items in the news list: a "Talk" label after the date */
+.home-news .news-list .news-kind {
+    color: #186ca3;
 }
-.home-news .talk-list {
-    list-style: none;
-    margin: 0px;
-    padding: 0px;
-}
-.home-news .talk-list .talk-item {
-    font-size: 13.5px;
-    line-height: 1.45;
-    color: #606f7b;
-    padding: 8px 2px;
-    margin: 0px;
-    border-bottom: 1px solid #eef0f2;
-}
-.home-news .talk-list .talk-date {
-    color: #8a96a0;
-    white-space: nowrap;
-}
+
 /* The hidden <hr> elements between publications add uneven gaps; remove them from the layout */
 .home-pubs hr {
     display: none;
