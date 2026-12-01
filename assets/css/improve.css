@@ -224,9 +224,10 @@ display: none;
     }
 }
 
-/* Home page: recent news as a third column
-   Narrow screens: intro, then news, then publications (single column).
-   925px and wider (the width at which the theme puts the profile sidebar in its own column): news sits in a right-hand column beside the intro and publications. */
+/* Home page: recent news
+   The news list (_includes/home-news.html) is included twice. Below 925px the "inline" copy
+   shows under the intro paragraph; from 925px (the width at which the theme puts the profile
+   in its own column) the "sidebar" copy shows under the profile, links and CV. */
 .home-news {
     margin: 28px 0px 24px 0px;
 }
@@ -237,44 +238,32 @@ display: none;
     text-transform: uppercase;
     letter-spacing: 0.04em;
     color: #4a5761;
-    margin: 0px 0px 12px 0px;
+    margin: 0px 0px 6px 0px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #e3e6e9;
+}
+.home-news--sidebar {
+    display: none;
 }
 @media screen and (min-width: 57.8125em) {
-    /* use the empty right-hand margin of the page for the news column */
+    .home-news--inline {
+        display: none;
+    }
+    .home-news--sidebar {
+        display: block;
+        margin-top: 32px;
+    }
+    /* a slightly wider profile column on the home page, so the news text has room */
+    .sidebar.sidebar--home {
+        width: 21%;
+    }
     .page:has(.home-layout) {
+        width: 77%;
+        padding-left: 3%;
         padding-right: 0;
     }
-    .home-layout {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) clamp(210px, 26%, 280px);
-        grid-template-rows: auto 1fr;
-        column-gap: clamp(20px, 2.5vw, 32px);
-        align-items: start;
-    }
-    .home-intro { grid-column: 1; grid-row: 1; }
-    .home-pubs  { grid-column: 1; grid-row: 2; }
-    .home-news  {
-        grid-column: 2;
-        grid-row: 1 / span 2;
-        margin-top: 0px;
-    }
-    .home-news .news-list .news-item {
-        gap: 12px;
-        padding: 10px 12px;
-        align-items: flex-start;
-    }
-    .home-news .news-list .news-logo {
-        flex: 0 0 44px;
-        width: 44px;
-        height: 44px;
-    }
-    .home-news .news-list .news-text {
-        font-size: 13px;
-        line-height: 1.45;
-    }
 }
+
 /* Publication thumbnails: every image sits in the same 4:3 tile.
    The whole image stays visible (contain); the space around a wide or tall image
    is filled with a blurred copy of the same image (set per item with --thumb). */

@@ -16,55 +16,7 @@ redirect_from:
 
 </div>
 
-<aside class="home-news" aria-labelledby="home-news-heading">
-<h2 id="home-news-heading" class="home-news__heading">Recent News</h2>
-<div class="news-list">
-  <a class="news-item" href="/aihelpdesk/">
-    <span class="news-text"><span class="news-date">November 2026</span>Launched <em>AI Help Desk</em>, free AI and tech support for Baltimore business owners, with Baltimore City</span>
-  </a>
-  <a class="news-item" href="https://www.mozillafoundation.org/en/responsible-computing-challenge/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">September 2026</span>Received a <em>Mozilla Responsible Computing Challenge</em> grant (PI, with Julie Sayo and Sanorita Dey)</span>
-  </a>
-  <a class="news-item" href="https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">April 2026</span>Commentary in <em>MIT Technology Review</em> on consent for gig workers who train humanoid robots</span>
-  </a>
-  <a class="news-item" href="https://needle.podbean.com/e/ai-unscripted-from-policy-to-participation-co-creating-ai-guidelines-with-students/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">March 2026</span>Guest on the USM Kirwan Center&rsquo;s <em>AI, Unscripted</em> podcast on participatory AI governance</span>
-  </a>
-  <a class="news-item" href="https://www.usmd.edu/cai/inaugural-cohort-faculty-named-generative-ai-pedagogy-fellows" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">September 2025</span>Named a USM Generative AI Pedagogy Fellow (inaugural cohort)</span>
-  </a>
-  <a class="news-item" href="https://cra.org/crn/2025/10/cra-trustworthy-ai-research-fellow-spotlight-yasmine-kotturi/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">August 2025</span>Named a CRA Trustworthy AI Fellow (inaugural cohort)</span>
-  </a>
-  <a class="news-item" href="https://entrepreneurship.umbc.edu/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">March 2025</span>Received the UMBC Carroll Faculty Research Award (Co-PI)</span>
-  </a>
-</div>
-<details class="news-more">
-<summary>Show earlier news</summary>
-<div class="news-list">
-  <a class="news-item" href="https://entrepreneurship.umbc.edu/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">March 2025</span>Received the UMBC CENTRE Award to sustain BizChat (PI)</span>
-  </a>
-  <a class="news-item" href="https://www.faspe-ethics.org/2025-fellows/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">January 2025</span>Named a FASPE Design and Technology Fellow</span>
-  </a>
-  <a class="news-item" href="https://calt.umbc.edu/academic-innovation-competition/" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">December 2024</span>Received the UMBC Hrabowski Fund for Pedagogy Innovation (PI)</span>
-  </a>
-  <a class="news-item" href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2222719" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">2022</span>Received an NSF FW-HTF award (Co-PI)</span>
-  </a>
-  <a class="news-item" href="https://risingstars.utexas.edu/profiles/yasmine-kotturi" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">2022</span>Named an EECS Rising Star</span>
-  </a>
-  <a class="news-item" href="https://csd.cmu.edu/news/five-scs-students-named-siebel-scholars" target="_blank" rel="noopener">
-    <span class="news-text"><span class="news-date">2022</span>Received the Siebel Scholars Award</span>
-  </a>
-</div>
-</details>
-</aside>
+{% include home-news.html variant="inline" %}
 
 <div class="home-pubs" markdown="1">
 
