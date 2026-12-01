@@ -25,7 +25,7 @@
         {% endif %}
         {% if img.title %}title="{{ img.title }}"{% endif %}
       >
-        <img src=
+        <img loading="lazy" decoding="async" src=
           {% if img.image_path contains "://" %}
             "{{ img.image_path }}"
           {% else %}
@@ -34,7 +34,7 @@
           alt="{% if img.alt %}{{ img.alt }}{% endif %}">
       </a>
     {% else %}
-      <img src=
+      <img loading="lazy" decoding="async" src=
         {% if img.image_path contains "://" %}
           "{{ img.image_path }}"
         {% else %}

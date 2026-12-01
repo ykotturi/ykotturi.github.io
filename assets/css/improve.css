@@ -223,3 +223,55 @@ display: none;
         height: 44px;
     }
 }
+
+/* Home page: recent news as a third column
+   Narrow screens: intro, then news, then publications (single column).
+   1200px and wider: news sits in a right-hand column beside the intro and publications. */
+.home-news {
+    margin: 28px 0px 24px 0px;
+}
+.home-news .home-news__heading {
+    font-family: 'Roboto Slab', serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #4a5761;
+    margin: 0px 0px 12px 0px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+@media screen and (min-width: 1200px) {
+    /* use the empty right-hand margin of the page for the news column */
+    .page:has(.home-layout) {
+        padding-right: 0;
+    }
+    .home-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 280px;
+        grid-template-rows: auto 1fr;
+        column-gap: 32px;
+        align-items: start;
+    }
+    .home-intro { grid-column: 1; grid-row: 1; }
+    .home-pubs  { grid-column: 1; grid-row: 2; }
+    .home-news  {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        margin-top: 0px;
+    }
+    .home-news .news-list .news-item {
+        gap: 12px;
+        padding: 10px 12px;
+        align-items: flex-start;
+    }
+    .home-news .news-list .news-logo {
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+    }
+    .home-news .news-list .news-text {
+        font-size: 13px;
+        line-height: 1.45;
+    }
+}

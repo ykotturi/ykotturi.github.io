@@ -8,7 +8,49 @@ redirect_from:
   - /about.html
 ---
 
+<div class="home-layout">
+
+<div class="home-intro" markdown="1">
+
 ### I am an Assistant Professor of [Human-Centered Computing](https://hcc.umbc.edu/){:target="_blank"} at University of Maryland, Baltimore County in the Information Systems Department, where I direct the Everyday Design Lab. I am also an Affiliate Faculty in the Department of Computer Science and Electrical Engineering, a [CRA Trustworthy AI Fellow](https://cra.org/crn/2025/10/cra-trustworthy-ai-research-fellow-spotlight-yasmine-kotturi/){:target="_blank"}, a [USM Generative AI Pedagogy Fellow](https://www.usmd.edu/cai/inaugural-cohort-faculty-named-generative-ai-pedagogy-fellows){:target="_blank"}, and a [FASPE Design and Technology Fellow](https://www.faspe-ethics.org/2025-fellows/){:target="_blank"}. My work focuses on human-centered AI, the future of work, and community-engaged research, particularly with the goal of supporting worker resilience amid rapid technological change. I completed my Ph.D. in Human-Computer Interaction at Carnegie Mellon University. 
+
+</div>
+
+<aside class="home-news" aria-labelledby="home-news-heading">
+<h2 id="home-news-heading" class="home-news__heading">Recent News</h2>
+<div class="news-list">
+  <a class="news-item" href="/aihelpdesk/">
+    <span class="news-logo"><img src="/images/ahd-logo-city.png" alt="City of Baltimore"></span>
+    <span class="news-text"><span class="news-date">November 2026</span>We&rsquo;ve launched <em>AI Help Desk</em> in collaboration with the Baltimore City Mayor&rsquo;s Office of Small and Minority Business Advocacy &amp; Development, a free one-on-one AI and tech support service for Baltimore-based business owners</span>
+  </a>
+  <a class="news-item" href="https://www.mozillafoundation.org/en/responsible-computing-challenge/" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/mozilla-foundation-symbol.svg" alt="Mozilla Foundation"></span>
+    <span class="news-text"><span class="news-date">September 2026</span>I received a <em>Mozilla Responsible Computing Challenge</em> grant to reimagine computing ethics curriculum around the everyday ethical dilemmas technologists face, as PI with co-PIs Julie Sayo and Sanorita Dey at UMBC</span>
+  </a>
+  <a class="news-item" href="https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/mit-tech-review.png" alt="MIT Technology Review"></span>
+    <span class="news-text"><span class="news-date">April 2026</span>Read my commentary in <em>MIT Technology Review</em> on informed consent for the gig workers training humanoid robots at home</span>
+  </a>
+  <a class="news-item" href="https://needle.podbean.com/e/ai-unscripted-from-policy-to-participation-co-creating-ai-guidelines-with-students/" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/Podcast_Logo.png" alt="AI, Unscripted podcast"></span>
+    <span class="news-text"><span class="news-date">March 2026</span>Listen to my conversation with the University System of Maryland Kirwan Center&rsquo;s <em>AI, Unscripted</em> podcast on participatory AI governance in higher education</span>
+  </a>
+  <a class="news-item" href="https://www.usmd.edu/cai/inaugural-cohort-faculty-named-generative-ai-pedagogy-fellows" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/usm-logo.png" alt="University System of Maryland"></span>
+    <span class="news-text"><span class="news-date">September 2025</span>Selected by the UMBC Provost as a USM Generative AI Pedagogy Fellow in the inaugural cohort, 2025&ndash;2026</span>
+  </a>
+  <a class="news-item" href="https://cra.org/crn/2025/10/cra-trustworthy-ai-research-fellow-spotlight-yasmine-kotturi/" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/cra-logo.png" alt="Computing Research Association"></span>
+    <span class="news-text"><span class="news-date">August 2025</span>Honored to be a CRA Trustworthy AI Fellow in the inaugural cohort, 2025&ndash;2026</span>
+  </a>
+  <a class="news-item" href="https://entrepreneurship.umbc.edu/" target="_blank" rel="noopener">
+    <span class="news-logo"><img src="/images/UMBC-seal.png" alt="UMBC"></span>
+    <span class="news-text"><span class="news-date">March 2025</span>Received the UMBC Eileen and Jerry Carroll Faculty Research Award as Co-PI: Design Commons Lab: Technical and Design Skill Building with Entrepreneurs and Residents in Baltimore City, 2025&ndash;2026</span>
+  </a>
+</div>
+</aside>
+
+<div class="home-pubs" markdown="1">
 
 <!-- , under the supervision of [Chinmay Kulkarni](https://www.linkedin.com/in/chinmayk/){:target="_blank"}. More recently, I was a Postdoctoral Scholar working with [Jeffrey Bigham](https://www.cs.cmu.edu/~jbigham/){:target="_blank"}, also at Carnegie Mellon University. -->
 
@@ -40,7 +82,7 @@ redirect_from:
 
 <div class="projects-item">
   <div class="thumb" style="display: flex; align-items: center; justify-content: center;">
-    <img src='/images/policy-chi.png' style="width:360px;">
+    <img src='/images/policy-chi.jpg' style="width:360px;">
   </div>
 <div class="des" markdown="1">
 
@@ -97,7 +139,7 @@ Entrepreneurs in resource-constrained communities often lack time and support to
 
 <div class="projects-item">
   <div class="thumb" style="display: flex; align-items: center; justify-content: center;">
-    <img src='/images/bizchat-interface.png' style="width:360px;">
+    <img loading="lazy" decoding="async" src='/images/bizchat-interface.jpg' style="width:360px;">
   </div>
 <div class="des" markdown="1">
 
@@ -125,7 +167,7 @@ Generative AI can help small business owners automate tasks, increase efficiency
 
 <div class="projects-item">
 <div class="thumb">
-<img src='images/prototype.jpeg' style="width:300px;">
+<img loading="lazy" decoding="async" src='images/prototype.jpeg' style="width:300px;">
 </div>
 
 <div class="des" markdown="1">
@@ -155,7 +197,7 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 
 <div class="projects-item" style="display: flex; align-items: center;">
   <div class="thumb" style="display: flex; align-items: center; height: 100%;">
-    <img src='images/makers.jpeg' style="width:350px; display: block; margin: auto 0;">
+    <img loading="lazy" decoding="async" src='images/makers.jpeg' style="width:350px; display: block; margin: auto 0;">
   </div>
 
 <div class="des" markdown="1">
@@ -183,7 +225,7 @@ The maker movement embodies a resurgence in DIY creation, merging physical craft
 
 <div class="projects-item">
   <div class="thumb">
-    <img src='images/community-forge1.png' style="width:300px;">
+    <img loading="lazy" decoding="async" src='images/community-forge1.jpg' style="width:300px;">
   </div>
 <div class="des" markdown="1">
 
@@ -223,7 +265,7 @@ CHI 2024
 
 <div class="projects-item">
   <div class="thumb">
-    <img src='images/peerdea.png' style="width:300px;">
+    <img loading="lazy" decoding="async" src='images/peerdea.jpg' style="width:300px;">
   </div>
 <div class="des" markdown="1">
 
@@ -277,7 +319,7 @@ implicated.
 ----
 <div class="projects-item">
 <div class="thumb">
-<img src='images/storyboard_26.png' style="width:300px;">
+<img loading="lazy" decoding="async" src='images/storyboard_26.png' style="width:300px;">
 </div>
 
 <div class="des" markdown="1">
@@ -314,7 +356,7 @@ of use in a social context.
 ----
 <div class="projects-item">
 <div class="thumb">
-<img src='images/tech-help-desk3.jpg' style="width:300px;">
+<img loading="lazy" decoding="async" src='images/tech-help-desk3.jpg' style="width:300px;">
 </div>
 
 <div class="des" markdown="1">
@@ -365,7 +407,7 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 
 <div class="projects-item">
 <div class="thumb">
-<img src='images/tech-help-desk.png' style="width:300px;">
+<img loading="lazy" decoding="async" src='images/tech-help-desk.jpg' style="width:300px;">
 </div>
 
 <div class="des" markdown="1">
@@ -399,68 +441,43 @@ Yasmine Kotturi, TJ Johnson, Michael Skirpan, Sarah E Fox, Jeffrey P Bigham, Amy
 
 
 
-<div class="project-label">
-  Recent News
+
+<br>
+
+<br>
+
 </div>
 
-<div class="news-list">
-  <a class="news-item" href="/aihelpdesk/">
-    <span class="news-logo"><img src="/images/ahd-logo-city.png" alt="City of Baltimore"></span>
-    <span class="news-text"><span class="news-date">November 2026</span>We&rsquo;ve launched <em>AI Help Desk</em> in collaboration with the Baltimore City Mayor&rsquo;s Office of Small and Minority Business Advocacy &amp; Development, a free one-on-one AI and tech support service for Baltimore-based business owners</span>
-  </a>
-  <a class="news-item" href="https://www.mozillafoundation.org/en/responsible-computing-challenge/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/mozilla-foundation-symbol.svg" alt="Mozilla Foundation"></span>
-    <span class="news-text"><span class="news-date">September 2026</span>I received a <em>Mozilla Responsible Computing Challenge</em> grant to reimagine computing ethics curriculum around the everyday ethical dilemmas technologists face, as PI with co-PIs Julie Sayo and Sanorita Dey at UMBC</span>
-  </a>
-  <a class="news-item" href="https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/mit-tech-review.png" alt="MIT Technology Review"></span>
-    <span class="news-text"><span class="news-date">April 2026</span>Read my commentary in <em>MIT Technology Review</em> on informed consent for the gig workers training humanoid robots at home</span>
-  </a>
-  <a class="news-item" href="https://needle.podbean.com/e/ai-unscripted-from-policy-to-participation-co-creating-ai-guidelines-with-students/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/Podcast_Logo.png" alt="AI, Unscripted podcast"></span>
-    <span class="news-text"><span class="news-date">March 2026</span>Listen to my conversation with the University System of Maryland Kirwan Center&rsquo;s <em>AI, Unscripted</em> podcast on participatory AI governance in higher education</span>
-  </a>
-  <a class="news-item" href="https://www.usmd.edu/cai/inaugural-cohort-faculty-named-generative-ai-pedagogy-fellows" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/usm-logo.png" alt="University System of Maryland"></span>
-    <span class="news-text"><span class="news-date">September 2025</span>Selected by the UMBC Provost as a USM Generative AI Pedagogy Fellow in the inaugural cohort, 2025&ndash;2026</span>
-  </a>
-  <a class="news-item" href="https://cra.org/crn/2025/10/cra-trustworthy-ai-research-fellow-spotlight-yasmine-kotturi/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/cra-logo.png" alt="Computing Research Association"></span>
-    <span class="news-text"><span class="news-date">August 2025</span>Honored to be a CRA Trustworthy AI Fellow in the inaugural cohort, 2025&ndash;2026</span>
-  </a>
+</div>
+
+<!-- Older news, not shown on the home page (it lists only the seven most recent items).
+To show one again, move it into the "Recent News" list above and move the oldest shown item here.
+
   <a class="news-item" href="https://entrepreneurship.umbc.edu/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/UMBC-seal.png" alt="UMBC"></span>
-    <span class="news-text"><span class="news-date">March 2025</span>Received the UMBC Eileen and Jerry Carroll Faculty Research Award as Co-PI: Design Commons Lab: Technical and Design Skill Building with Entrepreneurs and Residents in Baltimore City, 2025&ndash;2026</span>
-  </a>
-  <a class="news-item" href="https://entrepreneurship.umbc.edu/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/UMBC-seal.png" alt="UMBC"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/UMBC-seal.png" alt="UMBC"></span>
     <span class="news-text"><span class="news-date">March 2025</span>Received the UMBC Commercialization &amp; Entrepreneurship Research (CENTRE) Award as PI: Sustaining Community-Driven AI: A Civic Commercialization Approach for BizChat, 2025&ndash;2026</span>
   </a>
   <a class="news-item" href="https://www.faspe-ethics.org/2025-fellows/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/faspe_logo.jpg" alt="FASPE"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/faspe_logo.jpg" alt="FASPE"></span>
     <span class="news-text"><span class="news-date">January 2025</span>Honored to be selected as a 2025 FASPE Design and Technology Fellow</span>
   </a>
   <a class="news-item" href="https://calt.umbc.edu/academic-innovation-competition/" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/UMBC-seal.png" alt="UMBC"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/UMBC-seal.png" alt="UMBC"></span>
     <span class="news-text"><span class="news-date">December 2024</span>Received the UMBC President Hrabowski Fund for Pedagogy Innovation as PI: Student-Driven Policy for Integrating Generative AI in a Design Classroom, 2024&ndash;2025</span>
   </a>
   <a class="news-item" href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2222719" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/NSF.png" alt="National Science Foundation"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/NSF.png" alt="National Science Foundation"></span>
     <span class="news-text">Received an NSF FW-HTF award as Co-PI with Nik Martelaro, Wendy Ju, and Laura Dabbish: Using Technology to Transform Makers into Creative Entrepreneurs, 2022&ndash;2023</span>
   </a>
   <a class="news-item" href="https://risingstars.utexas.edu/profiles/yasmine-kotturi" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/rising-star.png" alt="EECS Rising Stars"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/rising-star.png" alt="EECS Rising Stars"></span>
     <span class="news-text"><span class="news-date">2022</span>Grateful to be deemed an EECS Rising Star</span>
   </a>
   <a class="news-item" href="https://csd.cmu.edu/news/five-scs-students-named-siebel-scholars" target="_blank" rel="noopener">
-    <span class="news-logo"><img src="/images/S_scholars_logo-color.jpeg" alt="Siebel Scholars"></span>
+    <span class="news-logo"><img loading="lazy" decoding="async" src="/images/S_scholars_logo-color.jpeg" alt="Siebel Scholars"></span>
     <span class="news-text"><span class="news-date">2022</span>Received the Siebel Scholars Award</span>
   </a>
-</div>
-
-<br>
-
-<br>
+-->
 
 <div class="project-label">
 Thank you to the supporters of my work:
@@ -469,38 +486,38 @@ Thank you to the supporters of my work:
 <div class="project-supporters">
 
 <div class="item">
-<img src='/images/mozilla-foundation-wordmark.svg' width="160" alt="Mozilla Foundation">
+<img loading="lazy" decoding="async" src='/images/mozilla-foundation-wordmark.svg' width="160" alt="Mozilla Foundation">
 </div>
 
 <div class="item">
-<img src='/images/cra-logo.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/cra-logo.png' width="100" >
 </div>
 
 <div class="item">
-<img src='/images/UMBC-seal.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/UMBC-seal.png' width="100" >
 </div>
 
 <div class="item">
-<img src='/images/NSF.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/NSF.png' width="100" >
 </div>
 
 <div class="item">
-<img src='/images/etsy-logo.png' width="105">
+<img loading="lazy" decoding="async" src='/images/etsy-logo.png' width="105">
 </div>
 
 <div class="item">
-<img src='/images/insta-logo.png' width="50" >
+<img loading="lazy" decoding="async" src='/images/insta-logo.png' width="50" >
 </div>
 
 <div class="item">
-<img src='/images/onr-logo.png' width="125">
+<img loading="lazy" decoding="async" src='/images/onr-logo.png' width="125">
 </div>
 
 <div class="item">
-<img src='/images/S_scholars_logo-color.jpeg' width="200">
+<img loading="lazy" decoding="async" src='/images/S_scholars_logo-color.jpeg' width="200">
 </div>
 <div class="item">
-<img src='/images/waim.png' >
+<img loading="lazy" decoding="async" src='/images/waim.png' >
 </div>
 </div>
 

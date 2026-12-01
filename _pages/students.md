@@ -10,7 +10,7 @@ author_profile: true
 <div class="student-container">
   <div class="student-item">
     <a href="https://marjory-pineda.github.io/" target="_blank">
-      <img src="/images/Marjory_Pineda_headshot.jpg" alt="Marjory Pineda Estrada" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/Marjory_Pineda_headshot.jpg" alt="Marjory Pineda Estrada" class="student-photo">
       <h3 class="student-name">Marjory Pineda Estrada</h3>
     </a>
     <p class="student-degree">PhD Human-Centered Computing <br> University of Maryland, <br> Baltimore County</p>
@@ -18,14 +18,14 @@ author_profile: true
   </div>
   <div class="student-item">
     <a href="https://qizhao-umbc.github.io/" target="_blank">
-      <img src="/images/qi-zhao.jpg" alt="Qi Zhao" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/qi-zhao.jpg" alt="Qi Zhao" class="student-photo">
       <h3 class="student-name">Qi Zhao</h3>
     </a>
     <p class="student-degree">PhD Human-Centered Computing <br> University of Maryland, <br> Baltimore County</p>
   </div>
   <div class="student-item">
     <a href="https://wanjihiam16.github.io/malaika-wanjihia/" target="_blank">
-      <img src="/images/malaika-wanjihia.jpg" alt="Malaika Wanjihia" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/malaika-wanjihia.jpg" alt="Malaika Wanjihia" class="student-photo">
       <h3 class="student-name">Malaika Wanjihia</h3>
     </a>
     <p class="student-degree">PhD Human-Centered Computing <br> University of Maryland, <br> Baltimore County</p>
@@ -38,7 +38,7 @@ author_profile: true
 <div class="student-container">
   <div class="student-item">
     <a href="https://mvijay1.wixsite.com/mysite" target="_blank">
-      <img src="/images/manisha-vijay.jpg" alt="Manisha Vijay" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/manisha-vijay.jpg" alt="Manisha Vijay" class="student-photo">
       <h3 class="student-name">Manisha Vijay</h3>
     </a>
     <p class="student-degree">MS Human-Centered Computing '27, <br> University of Maryland, <br> Baltimore County</p>
@@ -46,7 +46,7 @@ author_profile: true
   </div>
   <div class="student-item">
     <a href="https://fisayoooooo.github.io/" target="_blank">
-      <img src="/images/fisayo-headshot.png" alt="Fisayo Oyolola" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/fisayo-headshot.jpg" alt="Fisayo Oyolola" class="student-photo">
       <h3 class="student-name">Fisayo Oyolola</h3>
     </a>
     <p class="student-degree">BS Information Systems '28, <br> University of Maryland, <br> Baltimore County</p>
@@ -59,7 +59,7 @@ author_profile: true
 <div class="student-container">
   <div class="student-item">
     <a href="https://quentinromerolauro.com/" target="_blank">
-      <img src="/images/quentin-romero-lauro.jpg" alt="Quentin Romero Lauro" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/quentin-romero-lauro.jpg" alt="Quentin Romero Lauro" class="student-photo">
       <h3 class="student-name">Quentin Romero Lauro</h3>
     </a>
     <p class="student-degree">BS Computer Science '26, <br> University of Pittsburgh</p>
@@ -68,7 +68,7 @@ author_profile: true
   </div>
   <div class="student-item">
     <a href="https://www.kaoruseki.com/" target="_blank">
-      <img src="/images/kaoru-seki.jpg" alt="Kaoru Seki" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/kaoru-seki.jpg" alt="Kaoru Seki" class="student-photo">
       <h3 class="student-name">Kaoru Seki</h3>
     </a>
     <p class="student-degree">MS Human-Centered Computing '25, <br> University of Maryland, <br> Baltimore County</p>
@@ -76,7 +76,7 @@ author_profile: true
   </div>
   <div class="student-item">
     <a href="https://ketulchhaya.com" target="_blank">
-      <img src="/images/ketul.jpg" alt="Ketul Chhaya" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/ketul.jpg" alt="Ketul Chhaya" class="student-photo">
       <h3 class="student-name">Ketul Chhaya</h3>
     </a>
     <p class="student-degree">MS Computer Science '26, <br> University of Maryland, <br> Baltimore County</p>
@@ -84,7 +84,7 @@ author_profile: true
   </div>
   <div class="student-item">
     <a href="https://aasmitabhattacharya.com/" target="_blank">
-      <img src="/images/aasmita-headshot.jpg" alt="Aasmita Bhattacharya headshot" class="student-photo">
+      <img loading="lazy" decoding="async" src="/images/aasmita-headshot.jpg" alt="Aasmita Bhattacharya headshot" class="student-photo">
       <h3 class="student-name">Aasmita Bhattacharya</h3>
     </a>
     <p class="student-degree">MS Human-Centered Computing '26, <br> University of Maryland, <br> Baltimore County</p>

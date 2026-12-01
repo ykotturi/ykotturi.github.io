@@ -14,7 +14,7 @@ author_profile: true
 
 <section class="lab-featured">
   <a href="{{ featured.url }}" class="lab-featured__image-link"{% if featured_external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
-    <img src="/images/{{ featured.image }}" alt="{{ featured.alt }}" class="lab-featured__image" style="object-position: {{ featured.image_position | default: 'center top' }};">
+    <img loading="lazy" decoding="async" src="/images/{{ featured.image }}" alt="{{ featured.alt }}" class="lab-featured__image" style="object-position: {{ featured.image_position | default: 'center top' }};">
   </a>
   <div class="lab-featured__body">
     <p class="lab-kicker">Featured</p>
@@ -33,7 +33,7 @@ author_profile: true
 {% for item in site.data.news %}
   <article class="lab-news-card{% unless item.image and item.image != "" %} lab-news-card--text{% endunless %}">
     {% if item.image and item.image != "" %}
-      <img src="/images/{{ item.image }}" alt="" class="lab-news-card__image">
+      <img loading="lazy" decoding="async" src="/images/{{ item.image }}" alt="" class="lab-news-card__image">
     {% endif %}
     <div class="lab-news-card__body">
       <p class="lab-meta">{{ item.date }}</p>
@@ -54,7 +54,7 @@ author_profile: true
   {% assign external = post.url | slice: 0, 4 %}
   <article class="lab-post-card">
     <a href="{{ post.url }}" class="lab-post-card__image-link"{% if external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
-      <img src="/images/{{ post.image }}" alt="{{ post.alt }}" class="lab-post-card__image">
+      <img loading="lazy" decoding="async" src="/images/{{ post.image }}" alt="{{ post.alt }}" class="lab-post-card__image">
     </a>
     <h3 class="lab-post-card__title">
       <a href="{{ post.url }}"{% if external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ post.title }}</a>
