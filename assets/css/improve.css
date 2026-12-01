@@ -226,7 +226,7 @@ display: none;
 
 /* Home page: recent news as a third column
    Narrow screens: intro, then news, then publications (single column).
-   1200px and wider: news sits in a right-hand column beside the intro and publications. */
+   925px and wider (the width at which the theme puts the profile sidebar in its own column): news sits in a right-hand column beside the intro and publications. */
 .home-news {
     margin: 28px 0px 24px 0px;
 }
@@ -241,16 +241,16 @@ display: none;
     padding-bottom: 8px;
     border-bottom: 1px solid #eee;
 }
-@media screen and (min-width: 1200px) {
+@media screen and (min-width: 57.8125em) {
     /* use the empty right-hand margin of the page for the news column */
     .page:has(.home-layout) {
         padding-right: 0;
     }
     .home-layout {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) 280px;
+        grid-template-columns: minmax(0, 1fr) clamp(210px, 26%, 280px);
         grid-template-rows: auto 1fr;
-        column-gap: 32px;
+        column-gap: clamp(20px, 2.5vw, 32px);
         align-items: start;
     }
     .home-intro { grid-column: 1; grid-row: 1; }
@@ -273,5 +273,19 @@ display: none;
     .home-news .news-list .news-text {
         font-size: 13px;
         line-height: 1.45;
+    }
+}
+/* Between 925px and 1199px the publications column is narrow: put each thumbnail above its text */
+@media screen and (min-width: 57.8125em) and (max-width: 1199px) {
+    .home-pubs .projects-item {
+        flex-wrap: wrap;
+    }
+    .home-pubs .projects-item .thumb {
+        width: 100%;
+        margin: 0px 0px 15px 0px;
+    }
+    .home-pubs .projects-item .thumb img {
+        max-width: 100%;
+        height: auto;
     }
 }
