@@ -58,8 +58,6 @@ redirect_from:
 
 Kaoru Seki and Manisha Vijay (co-first authors), Yasmine Kotturi
 
-Most classroom AI policies are written without student input and focus on penalizing misuse. This paper examines how participatory, student-led AI policy design can address this disconnect. Through a three-part participatory workshop series in a graduate design studio, students co-developed ten policy recommendations, later visualized in a zine and distributed across campus.
-
 CHI 2026
 
 <div class="des-bar">
@@ -85,8 +83,6 @@ Generative AI is reshaping education, yet most classroom policies are written wi
 ### Towards Designing for Resilience: Community-Centered Deployment of an AI Business Planning Tool in a Small Business Center
 
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
-
-Through community-centered workshops at a feminist makerspace, this study examines how entrepreneurs collectively navigate AI-assisted business planning—revealing tensions between instant outputs and reflective sensemaking, and how peer support enables adoption, adaptation, and refusal of AI tools.
 
 CHI 2026
 
@@ -114,8 +110,6 @@ Entrepreneurs in resource-constrained communities often lack time and support to
 ### BizChat: Scaffolding AI-Powered Business Planning for Small Business Owners Across Digital Skill Levels
 
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
-
-In this demo, we introduce BizChat, an AI-powered web application designed to help small business owners complete tedious yet essential back-office tasks (e.g., writing a business plan). Drawing from learning sciences, BizChat provides accessible, just-in-time support tailored to users' digital skills and business goals.
 
 CHIWORK Demo 2025
 
@@ -146,8 +140,6 @@ Generative AI can help small business owners automate tasks, increase efficiency
 
 Erin Gatz, Yasmine Kotturi, Andrea Afua Kwamya, Sarah E Fox
 
-We examine how feminist makerspaces sustain themselves as alternative communities challenging dominant technology production cultures. To do so, we conduct interviews with eighteen founders and members across eight U.S. feminist makerspaces, combined with autoethnographic reflection from the first author who cofounded a feminist makerspace.
-
 CSCW 2025
 
 <div class="des-bar">
@@ -173,8 +165,6 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 ### Understanding the Challenges of Maker Entrepreneurship
 
 Natalie Friedman, Alexandra Bremers, Adelaide Nyanyo, Ian Clark, Yasmine Kotturi, Laura Dabbish, Wendy Ju, Nikolas Martelaro
-
-This research examines the transition from maker to entrepreneur and the unique challenges creative people face when attempting to commercialize their physical goods. Through interviews with twenty maker entrepreneurs producing items like lamps and stickers, six creative service providers, and seven support professionals, the study identifies key obstacles and opportunities for technology design to better support this population.
 
 CSCW 2025
 
@@ -204,9 +194,6 @@ The maker movement embodies a resurgence in DIY creation, merging physical craft
 ### Deconstructing the Veneer of Simplicity: Co-Designing Introductory Generative AI Workshops with Local Entrepreneurs
 
 Yasmine Kotturi, Angel Anderson, Glenn Ford, Michael Skirpan, Jeffrey Bigham
-
-In this paper, we designed an interactive workshops series aimed to onboard local entrepreneurs to generative AI platforms for small business. We detail the importance of communal and supportive exposure to generative
-AI tools for local entrepreneurs, scaffolding actionable use (and supporting non-use), demystifying generative AI technologies by emphasizing entrepreneurial power, while simultaneously deconstructing the veneer of simplicity to address the many operational skills needed for successful application.
 
 CHI 2024
 
@@ -241,8 +228,6 @@ CHI 2024
 ### Peerdea: Co-Designing a Peer Support Platform with Creative Entrepreneurs
 
 Yasmine Kotturi, Jenny Yu, Pranav Khadpe, Harvey Zheng, Erin Gatz, Sarah Fox, Chinmay Kulkarni
-
-In this paper, we describe a multi-year partnership with a local feminist makerspace to build a social platform, called Peerdea, which centered creative entrepreneurs' needs such that online feedback and information exchange, and goal setting and accountability were more readily available to them. Through an iterative, community-collaborative approach with 46 creative entrepreneurs, we report on the kinds of peer support entrepreneurs sought on Peerdea such as feedback on in-progress and unpolished work.
 
 CSCW 2024
 
@@ -296,8 +281,6 @@ implicated.
 
 Quentin Romero Lauro, Jeffrey P. Bigham, Yasmine Kotturi
 
-We interviewed 11 entrepreneurs and support personnel to detail how entrepreneurs resourcefully leveraged their local networks to discover new use-cases of generative AI (e.g., by sharing accounts), assuage heightened techno-anxieties (e.g., by recruiting trusted confidants), overcome barriers to sustained use (e.g., by receiving wrap-around support), and establish boundaries of use.
-
 CSCW 2024 Poster
 
 
@@ -332,8 +315,6 @@ of use in a social context.
 ### Sustaining Community-Based Research in Computing: Lessons from Two Tech Capacity Building Initiatives for Local Businesses
 
 Yasmine Kotturi and Julie Hui (shared first authorship), TJ Johnson, Lutalo Sanifu, Tawanna Dillahunt
-
-Drawing on two multi-year programs for small-scale tech capacity building in post-industrial U.S. cities, this article presents a comparative analysis and retrospective ethnography to investigate the challenges and strategies for sustained community-based research in computing. In particular, our work aimed to better understand and contribute the necessary considerations and dynamics among the academic-community partnerships attributed to sustaining the community-based programs over time.
 
 CSCW 2024
 
@@ -383,8 +364,6 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 ### Tech Help Desk: Support for Local Entrepreneurs Addressing the Long Tail of Computing Challenges
 
 Yasmine Kotturi, TJ Johnson, Michael Skirpan, Sarah E Fox, Jeffrey P Bigham, Amy Pavel
-
- Even entrepreneurs whose businesses are not technological (e.g., handmade goods) need to be able to use a wide range of computing technologies in order to achieve their business goals. In this paper, we follow a participatory action research approach and collaborate with various stakeholders at an entrepreneurial co-working space to design "Tech Help Desk", an on-going technical service for entrepreneurs, which has been running for over four years.
 
  CHI 2022
  

@@ -288,7 +288,7 @@ display: none;
         padding: 16px;
     }
     .home-pubs .projects-item .thumb {
-        flex: 0 0 clamp(170px, 34%, 250px);
+        flex: 0 0 clamp(150px, 26%, 200px);
         width: auto;
         margin: 0px 20px 0px 0px;
     }
@@ -370,4 +370,25 @@ display: none;
 /* News items without a link: no hover colour change */
 .news-list div.news-item:hover .news-text {
     color: inherit;
+}
+/* Talks list in the home page news column: one line per talk, "Series, Institution, Date" */
+.home-news .home-news__heading--talks {
+    margin-top: 28px;
+}
+.home-news .talk-list {
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+}
+.home-news .talk-list .talk-item {
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: #606f7b;
+    padding: 8px 2px;
+    margin: 0px;
+    border-bottom: 1px solid #eef0f2;
+}
+.home-news .talk-list .talk-date {
+    color: #8a96a0;
+    white-space: nowrap;
 }
