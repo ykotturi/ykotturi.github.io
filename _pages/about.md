@@ -49,8 +49,8 @@ redirect_from:
 </div>
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/policy-chi.jpg');">
-    <img src='/images/policy-chi.jpg' alt="">
+  <div class="thumb thumb--frame">
+    <img src='/images/thumbs/policy-chi.jpg' alt="">
   </div>
 <div class="des" markdown="1">
 
@@ -77,8 +77,8 @@ Generative AI is reshaping education, yet most classroom policies are written wi
 </div>
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/prototype-bizchat.jpg');">
-    <img src='/images/prototype-bizchat.jpg' alt="">
+  <div class="thumb thumb--frame">
+    <img src='/images/thumbs/prototype-bizchat.jpg' alt="">
   </div>
 <div class="des" markdown="1">
 
@@ -106,8 +106,8 @@ Entrepreneurs in resource-constrained communities often lack time and support to
 
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/bizchat-interface.jpg');">
-    <img loading="lazy" decoding="async" src='/images/bizchat-interface.jpg' alt="">
+  <div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/bizchat-interface.jpg' alt="">
   </div>
 <div class="des" markdown="1">
 
@@ -134,8 +134,8 @@ Generative AI can help small business owners automate tasks, increase efficiency
 </div> 
 
 <div class="projects-item">
-<div class="thumb thumb--frame" style="--thumb: url('/images/prototype.jpeg');">
-    <img loading="lazy" decoding="async" src='/images/prototype.jpeg' alt="">
+<div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/prototype.jpg' alt="">
   </div>
 
 <div class="des" markdown="1">
@@ -164,8 +164,8 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 ---
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/makers.jpeg');">
-    <img loading="lazy" decoding="async" src='/images/makers.jpeg' alt="">
+  <div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/makers.jpg' alt="">
   </div>
 
 <div class="des" markdown="1">
@@ -192,8 +192,8 @@ The maker movement embodies a resurgence in DIY creation, merging physical craft
 ----
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/community-forge1.jpg');">
-    <img loading="lazy" decoding="async" src='/images/community-forge1.jpg' alt="">
+  <div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/community-forge1.jpg' alt="">
   </div>
 <div class="des" markdown="1">
 
@@ -232,8 +232,8 @@ CHI 2024
 ----
 
 <div class="projects-item">
-  <div class="thumb thumb--frame" style="--thumb: url('/images/peerdea.jpg');">
-    <img loading="lazy" decoding="async" src='/images/peerdea.jpg' alt="">
+  <div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/peerdea.jpg' alt="">
   </div>
 <div class="des" markdown="1">
 
@@ -286,8 +286,8 @@ implicated.
 
 ----
 <div class="projects-item">
-<div class="thumb thumb--frame" style="--thumb: url('/images/storyboard_26.png');">
-    <img loading="lazy" decoding="async" src='/images/storyboard_26.png' alt="">
+<div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/storyboard_26.jpg' alt="">
   </div>
 
 <div class="des" markdown="1">
@@ -323,8 +323,8 @@ of use in a social context.
 
 ----
 <div class="projects-item">
-<div class="thumb thumb--frame" style="--thumb: url('/images/tech-help-desk3.jpg');">
-    <img loading="lazy" decoding="async" src='/images/tech-help-desk3.jpg' alt="">
+<div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk3.jpg' alt="">
   </div>
 
 <div class="des" markdown="1">
@@ -374,8 +374,8 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 
 
 <div class="projects-item">
-<div class="thumb thumb--frame" style="--thumb: url('/images/tech-help-desk.jpg');">
-    <img loading="lazy" decoding="async" src='/images/tech-help-desk.jpg' alt="">
+<div class="thumb thumb--frame">
+    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk.jpg' alt="">
   </div>
 
 <div class="des" markdown="1">

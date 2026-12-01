@@ -264,38 +264,20 @@ display: none;
     }
 }
 
-/* Publication thumbnails: every image sits in the same 4:3 tile.
-   The whole image stays visible (contain); the space around a wide or tall image
-   is filled with a blurred copy of the same image (set per item with --thumb). */
+/* Publication thumbnails: each project has a 4:3 thumbnail cropped from its image
+   (images/thumbs/, 640x480), shown in a tile of the same shape. */
 .thumb--frame {
-    position: relative;
     aspect-ratio: 4 / 3;
-    border-radius: 10px;
+    border-radius: 8px;
     overflow: hidden;
     background-color: #f1f3f5;
-    border: 1px solid #e8ebee;
-}
-.thumb--frame::before {
-    content: "";
-    position: absolute;
-    inset: -20px;
-    background-image: var(--thumb);
-    background-size: cover;
-    background-position: center;
-    filter: blur(18px) saturate(1.1);
-    opacity: 0.55;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 .thumb--frame img {
-    position: relative;
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: contain;
-}
-@media screen and (max-width: 991px) {
-    .projects-item .thumb--frame {
-        aspect-ratio: 16 / 9;
-    }
+    object-fit: cover;
 }
 
 /* Home page publication cards beside the news column */
@@ -384,4 +366,8 @@ display: none;
 }
 .home-news .news-more .news-list {
     margin-top: 8px;
+}
+/* News items without a link: no hover colour change */
+.news-list div.news-item:hover .news-text {
+    color: inherit;
 }
