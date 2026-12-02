@@ -378,3 +378,23 @@ display: none;
 .home-pubs hr {
     display: none;
 }
+/* Venue label at the end of each publication title */
+.projects-item .des h3 .pub-venue {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #4a5761;
+    background-color: #eef1f4;
+    border-radius: 4px;
+    vertical-align: 2px;
+    white-space: nowrap;
+}
+/* Space between the intro paragraph and the publications */
+.home-pubs {
+    margin-top: 36px;
+}

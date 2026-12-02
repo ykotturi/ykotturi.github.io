@@ -54,11 +54,9 @@ redirect_from:
   </div>
 <div class="des" markdown="1">
 
-### Participatory, not Punitive: Student-Driven AI Policy Recommendations in a Design Classroom
+### Participatory, not Punitive: Student-Driven AI Policy Recommendations in a Design Classroom <span class="pub-venue">CHI 2026</span>
 
 Kaoru Seki and Manisha Vijay (co-first authors), Yasmine Kotturi
-
-CHI 2026
 
 <div class="des-bar">
   <a href="/files/CHI_2026___Student_AI_Policy-camera-ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -80,11 +78,9 @@ Generative AI is reshaping education, yet most classroom policies are written wi
   </div>
 <div class="des" markdown="1">
 
-### Towards Designing for Resilience: Community-Centered Deployment of an AI Business Planning Tool in a Small Business Center
+### Towards Designing for Resilience: Community-Centered Deployment of an AI Business Planning Tool in a Small Business Center <span class="pub-venue">CHI 2026</span>
 
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
-
-CHI 2026
 
 <div class="des-bar">
   <a href="/files/BizChat_CHI_2026_Final___Camera-Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -107,11 +103,9 @@ Entrepreneurs in resource-constrained communities often lack time and support to
   </div>
 <div class="des" markdown="1">
 
-### BizChat: Scaffolding AI-Powered Business Planning for Small Business Owners Across Digital Skill Levels
+### BizChat: Scaffolding AI-Powered Business Planning for Small Business Owners Across Digital Skill Levels <span class="pub-venue">CHIWORK Demo 2025</span>
 
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
-
-CHIWORK Demo 2025
 
 <div class="des-bar">
   <a href="/files/CHI_WORK_Demo_2025_Camera_Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -134,13 +128,11 @@ Generative AI can help small business owners automate tasks, increase efficiency
 
 <div class="des" markdown="1">
 
-### A Node on the Constellation: The Role of Feminist Makerspaces in Building and Sustaining Alternative Cultures of Technology Production <i class="fas fa-trophy" style="color: #FFD700;"></i>
+### A Node on the Constellation: The Role of Feminist Makerspaces in Building and Sustaining Alternative Cultures of Technology Production <i class="fas fa-trophy" style="color: #FFD700;"></i> <span class="pub-venue">CSCW 2025</span>
 
 <p style="font-size: 0.9em; color: #555; margin-top: 0.5em;"><i class="fas fa-award"></i> <strong>DEI Award Recipient</strong></p>
 
 Erin Gatz, Yasmine Kotturi, Andrea Afua Kwamya, Sarah E Fox
-
-CSCW 2025
 
 <div class="des-bar">
   <a href="https://dl.acm.org/doi/pdf/10.1145/3757543" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -162,11 +154,9 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 
 <div class="des" markdown="1">
 
-### Understanding the Challenges of Maker Entrepreneurship
+### Understanding the Challenges of Maker Entrepreneurship <span class="pub-venue">CSCW 2025</span>
 
 Natalie Friedman, Alexandra Bremers, Adelaide Nyanyo, Ian Clark, Yasmine Kotturi, Laura Dabbish, Wendy Ju, Nikolas Martelaro
-
-CSCW 2025
 
 <div class="des-bar">
   <a href="https://dl.acm.org/doi/pdf/10.1145/3711096" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -191,13 +181,13 @@ The maker movement embodies a resurgence in DIY creation, merging physical craft
 
 
 
-### Deconstructing the Veneer of Simplicity: Co-Designing Introductory Generative AI Workshops with Local Entrepreneurs
+### Deconstructing the Veneer of Simplicity: Co-Designing Introductory Generative AI Workshops with Local Entrepreneurs <span class="pub-venue">CHI 2024</span>
 
 Yasmine Kotturi, Angel Anderson, Glenn Ford, Michael Skirpan, Jeffrey Bigham
 
-CHI 2024
+ 
 
- <div class="des-bar">
+<div class="des-bar">
    <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
    <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy"></i> <span>Copy BibTeX</span></a> -->
    <a href="/files/Kotturi_CHI_2024_Entrepreneurs_X_genAI_Revised.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -225,13 +215,13 @@ CHI 2024
 <div class="des" markdown="1">
 
 
-### Peerdea: Co-Designing a Peer Support Platform with Creative Entrepreneurs
+### Peerdea: Co-Designing a Peer Support Platform with Creative Entrepreneurs <span class="pub-venue">CSCW 2024</span>
 
 Yasmine Kotturi, Jenny Yu, Pranav Khadpe, Harvey Zheng, Erin Gatz, Sarah Fox, Chinmay Kulkarni
 
-CSCW 2024
+ 
 
- <div class="des-bar">
+<div class="des-bar">
    <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
    <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy"></i> <span>Copy BibTeX</span></a> -->
    <a href="/files/Kotturi_etal_CSCW24_Peerdea_Camera_Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
@@ -277,12 +267,9 @@ implicated.
 
 <div class="des" markdown="1">
 
-### Exploring the Role of Social Support when Integrating Generative AI in Small Business Workflows
+### Exploring the Role of Social Support when Integrating Generative AI in Small Business Workflows <span class="pub-venue">CSCW 2024 Poster</span>
 
 Quentin Romero Lauro, Jeffrey P. Bigham, Yasmine Kotturi
-
-CSCW 2024 Poster
-
 
 <div class="des-bar">
   <!-- <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe"></i> Project website </a> -->
@@ -312,13 +299,9 @@ of use in a social context.
 
 <div class="des" markdown="1">
 
-### Sustaining Community-Based Research in Computing: Lessons from Two Tech Capacity Building Initiatives for Local Businesses
+### Sustaining Community-Based Research in Computing: Lessons from Two Tech Capacity Building Initiatives for Local Businesses <span class="pub-venue">CSCW 2024</span>
 
 Yasmine Kotturi and Julie Hui (shared first authorship), TJ Johnson, Lutalo Sanifu, Tawanna Dillahunt
-
-CSCW 2024
-
-
 
 <div class="des-bar">
   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
@@ -361,12 +344,10 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 
 <div class="des" markdown="1">
 
-### Tech Help Desk: Support for Local Entrepreneurs Addressing the Long Tail of Computing Challenges
+### Tech Help Desk: Support for Local Entrepreneurs Addressing the Long Tail of Computing Challenges <span class="pub-venue">CHI 2022</span>
 
 Yasmine Kotturi, TJ Johnson, Michael Skirpan, Sarah E Fox, Jeffrey P Bigham, Amy Pavel
 
- CHI 2022
- 
 <div class="des-bar">
   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
   <a href="/files/chi22b-sub2264-cam-i16.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
