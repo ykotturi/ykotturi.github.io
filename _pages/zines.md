@@ -11,6 +11,7 @@ author_profile: true
   <div class="zine-gallery">
     <a class="zine-card" href="/zines/ai-policy/">
       <div class="zine-card-cover">
+        {% comment %}TODO: replace this cover with a better photo of the zine (see TODO.md).{% endcomment %}
         <img src="/images/zine-ai-policy-thumb.jpg" alt="Cover of the Student-Driven AI Policy Recommendations zine">
       </div>
       <div class="zine-card-body">

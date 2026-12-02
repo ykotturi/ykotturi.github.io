@@ -134,6 +134,7 @@ exclude:
   - Gruntfile.js
   - LICENSE
   - README
+  - TODO.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
