@@ -408,10 +408,10 @@ display: none;
 .home-news .home-news__heading {
     font-weight: 400;
 }
-/* Publication titles: same font as the author lines, regular weight */
+/* Publication titles: same font as the author lines, semibold */
 .projects-item .des h3 {
     font-family: 'Libre Franklin', sans-serif !important;
-    font-weight: 400;
+    font-weight: 600;
 }
 /* "Thank you to the supporters of my work" heading at normal weight */
 .project-label {
