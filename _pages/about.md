@@ -45,7 +45,7 @@ redirect_from:
 
 ----
 <div class="project-label">
-  Selected Projects and Publications
+  Selected Publications
 </div>
 
 <div class="projects-item">

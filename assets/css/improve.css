@@ -408,3 +408,7 @@ display: none;
 .home-news .home-news__heading {
     font-weight: 400;
 }
+/* Publication titles in the same font as the author lines (Roboto) */
+.projects-item .des h3 {
+    font-family: 'Roboto', sans-serif !important;
+}
