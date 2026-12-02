@@ -398,3 +398,8 @@ display: none;
 .home-pubs {
     margin-top: 36px;
 }
+/* Home page intro paragraph (written as a level-3 heading): normal weight */
+.home-intro h3,
+.home-intro h3 a {
+    font-weight: 400;
+}
