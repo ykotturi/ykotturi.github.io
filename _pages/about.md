@@ -409,9 +409,6 @@ Thank you to the supporters of my work:
 <img loading="lazy" decoding="async" src='/images/insta-logo.png' width="50" >
 </div>
 
-<div class="item">
-<img loading="lazy" decoding="async" src='/images/onr-logo.png' width="125">
-</div>
 
 <div class="item">
 <img loading="lazy" decoding="async" src='/images/S_scholars_logo-color.jpeg' width="200">

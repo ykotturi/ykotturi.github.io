@@ -413,3 +413,7 @@ display: none;
     font-family: 'Libre Franklin', sans-serif !important;
     font-weight: 400;
 }
+/* "Thank you to the supporters of my work" heading at normal weight */
+.project-label {
+    font-weight: 400;
+}
