@@ -467,3 +467,28 @@ display: none;
         margin-left: 4px;
     }
 }
+/* Profile links row: centred in the sidebar column, with a dot between items */
+@media screen and (min-width: 57.8125em) {
+    .author__urls-wrapper {
+        display: block;
+        width: 100%;
+    }
+    .author__urls.social-icons {
+        justify-content: center;
+        gap: 0;
+        width: 100%;
+    }
+    .author__urls.social-icons li {
+        display: inline-flex;
+        align-items: center;
+    }
+    .author__urls.social-icons li + li::before {
+        content: "\00B7";
+        color: #9aa5ae;
+        font-size: 18px;
+        margin: 0 8px;
+    }
+    .author__url--cv a {
+        margin-left: 0;
+    }
+}
