@@ -403,3 +403,8 @@ display: none;
 .home-intro h3 a {
     font-weight: 400;
 }
+/* Section headings on the home page at normal weight */
+.home-pubs .project-label,
+.home-news .home-news__heading {
+    font-weight: 400;
+}
