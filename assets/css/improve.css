@@ -117,7 +117,7 @@ hr {
 .author__urls.social-icons li
 {    font-size: 14px;
     color: #606f7b;
-    border-bottom: 1px solid #eee;
+    border-bottom: 0;
     margin: 0px 0px 0px 0px;
 }
 .author__urls.social-icons li i
@@ -318,7 +318,7 @@ display: none;
     padding: 10px 2px;
     margin: 0px;
     border: 0;
-    border-bottom: 1px solid #eef0f2;
+    border-bottom: 0;
     border-radius: 0;
     background: none;
 }
@@ -417,19 +417,7 @@ display: none;
 .project-label {
     font-weight: 400;
 }
-/* Header: a wavy line instead of the straight grey border */
+/* Header: no line below the navigation */
 .masthead {
     border-bottom: 0 !important;
-}
-.masthead::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -5px;
-    height: 10px;
-    pointer-events: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10'%3E%3Cpath d='M0 5 Q 10 0 20 5 T 40 5' fill='none' stroke='%2386bdd3' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: repeat-x;
-    background-size: 40px 10px;
 }
