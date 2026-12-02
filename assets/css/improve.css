@@ -1,11 +1,11 @@
 body {
 
-    font-family: 'Roboto', sans-serif !important;
+    font-family: 'Libre Franklin', sans-serif !important;
     color: #606f7b !important;
 
 
 }h1,h2,h3,h4,h5,h6 {
-    font-family: 'Roboto Slab', serif !important;
+    font-family: 'Libre Franklin', sans-serif !important;
 
 }
 a {
@@ -70,7 +70,7 @@ hr {
 {
     font-size: 16px;
     text-transform: uppercase;
-    font-family: 'Roboto Slab', serif !important;
+    font-family: 'Libre Franklin', sans-serif !important;
     font-weight: 700;
     margin: 0px 0px 15px 0px;
 }
@@ -230,7 +230,7 @@ display: none;
     margin: 28px 0px 24px 0px;
 }
 .home-news .home-news__heading {
-    font-family: 'Roboto Slab', serif;
+    font-family: 'Libre Franklin', sans-serif;
     font-size: 15px;
     font-weight: 600;
     text-transform: uppercase;
@@ -383,7 +383,7 @@ display: none;
     display: inline-block;
     margin-left: 6px;
     padding: 1px 7px;
-    font-family: 'Roboto', sans-serif;
+    font-family: 'Libre Franklin', sans-serif;
     font-size: 12px;
     font-weight: 500;
     line-height: 1.5;
@@ -408,7 +408,8 @@ display: none;
 .home-news .home-news__heading {
     font-weight: 400;
 }
-/* Publication titles in the same font as the author lines (Roboto) */
+/* Publication titles: same font as the author lines, regular weight */
 .projects-item .des h3 {
-    font-family: 'Roboto', sans-serif !important;
+    font-family: 'Libre Franklin', sans-serif !important;
+    font-weight: 400;
 }
