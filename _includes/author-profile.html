@@ -24,15 +24,15 @@
     <ul class="author__urls social-icons">
       {% comment %} Profile links, in this order: Google Scholar, LinkedIn, GitHub, CV {% endcomment %}
       {% if author.googlescholar %}
-        <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap"></i> Google Scholar</a></li>
+        <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i> <span class="author__url-label">Google Scholar</span></a></li>
       {% endif %}
       {% if author.linkedin %}
-        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i> <span class="author__url-label">LinkedIn</span></a></li>
       {% endif %}
       {% if author.github %}
-        <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+        <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i> <span class="author__url-label">GitHub</span></a></li>
       {% endif %}
-        <li><a href="/files/Kotturi_Yasmine_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-address-card"></i> CV</a></li>
+        <li class="author__url--cv"><a href="/files/Kotturi_Yasmine_CV.pdf" target="_blank" rel="noopener noreferrer" title="CV (PDF)"><i class="fas fa-address-card" aria-hidden="true"></i> CV</a></li>
       {% if author.employer %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.employer }}</li>
       {% endif %}

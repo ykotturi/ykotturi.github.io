@@ -424,7 +424,9 @@ Thank you to the supporters of my work:
 
 
 <script>
-document.getElementById("copyBibLink").addEventListener("click", function(event) {
+// The "Copy BibTeX" link is currently commented out; only attach the handler if it exists.
+var copyBibLink = document.getElementById("copyBibLink");
+if (copyBibLink) copyBibLink.addEventListener("click", function(event) {
     event.preventDefault(); // Prevent the default anchor action
 
     // Get the BibTeX text from the textarea

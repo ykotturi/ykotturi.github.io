@@ -421,3 +421,49 @@ display: none;
 .masthead {
     border-bottom: 0 !important;
 }
+/* Profile links in one row (925px and wider): icons for Google Scholar, LinkedIn and GitHub, then the word CV.
+   The text labels stay in the page for screen readers; hovering an icon shows its name. */
+@media screen and (min-width: 57.8125em) {
+    .author__urls.social-icons {
+        display: flex !important;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 6px;
+        margin-top: 4px;
+    }
+    .author__urls.social-icons li {
+        display: inline-block;
+        padding: 0;
+    }
+    .author__urls.social-icons li a {
+        display: inline-flex;
+        align-items: center;
+        padding: 0;
+    }
+    .author__urls.social-icons li i {
+        font-size: 20px;
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+    }
+    .author__url-label {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+        border: 0;
+    }
+    .author__url--cv i {
+        display: none !important;
+    }
+    .author__url--cv a {
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        margin-left: 4px;
+    }
+}
