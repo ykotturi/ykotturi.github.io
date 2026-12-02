@@ -1,5 +1,5 @@
-{% if site.url %}
-  {% assign base_path = site.url | append: site.baseurl %}
-{% else %}
-  {% assign base_path = site.github.url %}
-{% endif %}
+{% comment %}
+  Root-relative base for links, stylesheets, scripts and images ("" or "/subpath"),
+  so pages work on any domain (yasminekotturi.com, ykotturi.github.io) and over http or https.
+  Absolute URLs that need a host (social preview images, canonical links) use site.url directly.
+{% endcomment %}{% assign base_path = site.baseurl %}
