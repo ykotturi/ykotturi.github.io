@@ -22,9 +22,6 @@
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>
     <ul class="author__urls social-icons">
-      {% if author.location %}
-        <li><i class="fas fa-map" aria-hidden="true"></i> {{ author.location }}</li>
-      {% endif %}
       {% comment %} Profile links, in this order: Google Scholar, LinkedIn, GitHub, CV {% endcomment %}
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-graduation-cap"></i> Google Scholar</a></li>
