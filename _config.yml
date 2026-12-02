@@ -9,7 +9,7 @@ title                    : "Yasmine Kotturi, Ph.D." #deleted from masterhead.htm
 title_separator          : "-"
 name                     : &name "Yasmine Kotturi, Ph.D."
 description              : &description "Information Systems Department, University of Maryland, Baltimore County"
-url                      : https://ykotturi.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://yasminekotturi.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ykotturi/ykotturi.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
