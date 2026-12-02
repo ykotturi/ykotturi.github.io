@@ -516,3 +516,13 @@ display: none;
 .greedy-nav .hidden-links {
     order: 4;
 }
+
+/* Accessibility: keyboard focus indicators and the skip link */
+.screen-reader-shortcut:focus {
+    top: 0;
+    left: 0;
+}
+.greedy-nav > button:focus-visible {
+    outline: 3px solid #1a1a1a;
+    outline-offset: 2px;
+}

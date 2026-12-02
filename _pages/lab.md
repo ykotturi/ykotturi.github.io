@@ -13,8 +13,8 @@ author_profile: true
 {% assign featured_external = featured.url | slice: 0, 4 %}
 
 <section class="lab-featured">
-  <a href="{{ featured.url }}" class="lab-featured__image-link"{% if featured_external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
-    <img loading="lazy" decoding="async" src="/images/{{ featured.image }}" alt="{{ featured.alt }}" class="lab-featured__image" style="object-position: {{ featured.image_position | default: 'center top' }};">
+  <a href="{{ featured.url }}" class="lab-featured__image-link" tabindex="-1" aria-hidden="true"{% if featured_external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
+    <img loading="lazy" decoding="async" src="/images/{{ featured.image }}" alt="" class="lab-featured__image" style="object-position: {{ featured.image_position | default: 'center top' }};">
   </a>
   <div class="lab-featured__body">
     <p class="lab-kicker">Featured</p>
@@ -53,8 +53,8 @@ author_profile: true
 {% for post in site.data.blog offset: 1 %}
   {% assign external = post.url | slice: 0, 4 %}
   <article class="lab-post-card">
-    <a href="{{ post.url }}" class="lab-post-card__image-link"{% if external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
-      <img loading="lazy" decoding="async" src="/images/{{ post.image }}" alt="{{ post.alt }}" class="lab-post-card__image">
+    <a href="{{ post.url }}" class="lab-post-card__image-link" tabindex="-1" aria-hidden="true"{% if external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>
+      <img loading="lazy" decoding="async" src="/images/{{ post.image }}" alt="" class="lab-post-card__image">
     </a>
     <h3 class="lab-post-card__title">
       <a href="{{ post.url }}"{% if external == "http" %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ post.title }}</a>

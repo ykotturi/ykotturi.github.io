@@ -50,7 +50,7 @@ redirect_from:
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img src='/images/thumbs/policy-chi.jpg' alt="">
+    <img src='/images/thumbs/policy-chi.jpg' alt="Cover of the Student-Driven AI Policy Recommendations zine beside a drawn comic panel of a teacher holding a No AI sign while a student uses AI on a laptop">
   </div>
 <div class="des" markdown="1">
 
@@ -59,12 +59,12 @@ redirect_from:
 Kaoru Seki and Manisha Vijay (co-first authors), Yasmine Kotturi
 
 <div class="des-bar">
-  <a href="/files/CHI_2026___Student_AI_Policy-camera-ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3772318.3790691" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="https://ykotturi.github.io/zines/ai-policy/" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-  <a href="https://www.youtube.com/watch?v=mgqnKTnAf2Q" target="_blank"><i class="fab fa-youtube"></i> Video </a>
-  <a href="https://lib.guides.umbc.edu/c.php?g=1475372&p=11187429" target="_blank"><i class="fas fa-archive"></i> Zine </a>
-  <a href="#" class="show-abstract"><i class="fas fa-quote-left"></i> Abstract</a>
+  <a href="/files/CHI_2026___Student_AI_Policy-camera-ready.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3772318.3790691" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="https://ykotturi.github.io/zines/ai-policy/" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+  <a href="https://www.youtube.com/watch?v=mgqnKTnAf2Q" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Video </a>
+  <a href="https://lib.guides.umbc.edu/c.php?g=1475372&p=11187429" target="_blank"><i class="fas fa-archive" aria-hidden="true"></i> Zine </a>
+  <a href="#" class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract</a>
 </div>
 </div>
 </div>
@@ -74,7 +74,7 @@ Generative AI is reshaping education, yet most classroom policies are written wi
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img src='/images/thumbs/prototype-bizchat.jpg' alt="">
+    <img src='/images/thumbs/prototype-bizchat.jpg' alt="Entrepreneurs working on laptops around a table at a BizChat workshop in the Prototype PGH makerspace">
   </div>
 <div class="des" markdown="1">
 
@@ -83,11 +83,11 @@ Generative AI is reshaping education, yet most classroom policies are written wi
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
 
 <div class="des-bar">
-  <a href="/files/BizChat_CHI_2026_Final___Camera-Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3772318.3791654" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="https://bizchat-io.vercel.app/" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-  <a href="https://youtu.be/yyl5oYCXmLU" target="_blank"><i class="fab fa-youtube"></i> Demo video </a>
-  <a href="#" class="show-abstract"><i class="fas fa-quote-left"></i> Abstract</a>
+  <a href="/files/BizChat_CHI_2026_Final___Camera-Ready.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3772318.3791654" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="https://bizchat-io.vercel.app/" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+  <a href="https://youtu.be/yyl5oYCXmLU" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Demo video </a>
+  <a href="#" class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract</a>
 </div>
 </div>
 </div>
@@ -99,7 +99,7 @@ Entrepreneurs in resource-constrained communities often lack time and support to
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/bizchat-interface.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/bizchat-interface.jpg' alt="Screenshot of the BizChat interface, with a chat assistant suggesting edits on the left and a business plan document on the right">
   </div>
 <div class="des" markdown="1">
 
@@ -108,12 +108,12 @@ Entrepreneurs in resource-constrained communities often lack time and support to
 Quentin Romero Lauro, Aakash Gautam, Yasmine Kotturi
 
 <div class="des-bar">
-  <a href="/files/CHI_WORK_Demo_2025_Camera_Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3707640.3731928" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="https://bizchat-io.vercel.app" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-  <a href="https://www.youtube.com/watch?v=jNYSqKafjKE" target="_blank"><i class="fab fa-youtube"></i> Video </a>
-  <a href="https://youtu.be/yyl5oYCXmLU" target="_blank"><i class="fab fa-youtube"></i> Demo video </a>
-  <a href="#" class="show-abstract"><i class="fas fa-quote-left"></i> Abstract</a>
+  <a href="/files/CHI_WORK_Demo_2025_Camera_Ready.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3707640.3731928" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="https://bizchat-io.vercel.app" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+  <a href="https://www.youtube.com/watch?v=jNYSqKafjKE" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Video </a>
+  <a href="https://youtu.be/yyl5oYCXmLU" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Demo video </a>
+  <a href="#" class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract</a>
 </div>
 </div>
 </div>
@@ -123,21 +123,21 @@ Generative AI can help small business owners automate tasks, increase efficiency
 
 <div class="projects-item">
 <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/prototype.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/prototype.jpg' alt="People gathered for a meeting inside the Prototype feminist makerspace, which has colorful geometric window decals">
   </div>
 
 <div class="des" markdown="1">
 
-### A Node on the Constellation: The Role of Feminist Makerspaces in Building and Sustaining Alternative Cultures of Technology Production <i class="fas fa-trophy" style="color: #FFD700;"></i> <span class="pub-venue">CSCW 2025</span>
+### A Node on the Constellation: The Role of Feminist Makerspaces in Building and Sustaining Alternative Cultures of Technology Production <i class="fas fa-trophy" style="color: #FFD700;" aria-hidden="true"></i> <span class="pub-venue">CSCW 2025</span>
 
-<p style="font-size: 0.9em; color: #555; margin-top: 0.5em;"><i class="fas fa-award"></i> <strong>DEI Award Recipient</strong></p>
+<p style="font-size: 0.9em; color: #555; margin-top: 0.5em;"><i class="fas fa-award" aria-hidden="true"></i> <strong>DEI Award Recipient</strong></p>
 
 Erin Gatz, Yasmine Kotturi, Andrea Afua Kwamya, Sarah E Fox
 
 <div class="des-bar">
-  <a href="https://dl.acm.org/doi/pdf/10.1145/3757543" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3757543" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+  <a href="https://dl.acm.org/doi/pdf/10.1145/3757543" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3757543" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
 </div>
 
 </div>
@@ -149,7 +149,7 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/makers.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/makers.jpg' alt="Collage of products by maker entrepreneurs: heart-shaped cookies, woven cuffs, a sculpture of a figure on a motorcycle, and a circuit board with a small display">
   </div>
 
 <div class="des" markdown="1">
@@ -159,9 +159,9 @@ Feminist makerspaces offer community-led alternatives to dominant tech cultures 
 Natalie Friedman, Alexandra Bremers, Adelaide Nyanyo, Ian Clark, Yasmine Kotturi, Laura Dabbish, Wendy Ju, Nikolas Martelaro
 
 <div class="des-bar">
-  <a href="https://dl.acm.org/doi/pdf/10.1145/3711096" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3711096" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+  <a href="https://dl.acm.org/doi/pdf/10.1145/3711096" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3711096" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
 </div>
 
 </div>
@@ -173,7 +173,7 @@ The maker movement embodies a resurgence in DIY creation, merging physical craft
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/community-forge1.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/community-forge1.jpg' alt="Local entrepreneurs seated around a table with laptops at a generative AI workshop at Community Forge">
   </div>
 <div class="des" markdown="1">
 
@@ -188,12 +188,12 @@ Yasmine Kotturi, Angel Anderson, Glenn Ford, Michael Skirpan, Jeffrey Bigham
  
 
 <div class="des-bar">
-   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
-   <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy"></i> <span>Copy BibTeX</span></a> -->
-   <a href="/files/Kotturi_CHI_2024_Entrepreneurs_X_genAI_Revised.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-   <a href="https://dl.acm.org/doi/10.1145/3613904.3642191" target="_blank"><i class="fas fa-link"></i> DOI </a>
-   <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-   <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTex</span> </a> -->
+   <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTeX</span></a> -->
+   <a href="/files/Kotturi_CHI_2024_Entrepreneurs_X_genAI_Revised.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+   <a href="https://dl.acm.org/doi/10.1145/3613904.3642191" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+   <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+   <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
  </div>
 </div>
 </div>
@@ -201,7 +201,7 @@ Yasmine Kotturi, Angel Anderson, Glenn Ford, Michael Skirpan, Jeffrey Bigham
   Generative AI platforms and features are permeating many aspects of work. Entrepreneurs from lean economies in particular are well positioned to outsource tasks to generative AI given limited resources. In this paper, we work to address a growing disparity in use of these technologies by building on a four-year partnership with a local entrepreneurial hub dedicated to equity in tech and entrepreneurship. Together, we co-designed an interactive workshops series aimed to onboard local entrepreneurs to generative AI platforms. Alongside four community-driven and iterative workshops with entrepreneurs across five months, we conducted interviews with 15 local entrepreneurs and community providers. We detail the importance of communal and supportive exposure to generative AI tools for local entrepreneurs, scaffolding actionable use (and supporting non-use), demystifying generative AI technologies by emphasizing entrepreneurial power, while simultaneously deconstructing the veneer of simplicity to address the many operational skills needed for successful application.
 </div>
 
-<textarea id="bibtexText" style="opacity: 0; position: absolute; top: -9999px;">
+<textarea id="bibtexText" aria-hidden="true" tabindex="-1" style="opacity: 0; position: absolute; top: -9999px;">
 
 </textarea>
 
@@ -210,7 +210,7 @@ Yasmine Kotturi, Angel Anderson, Glenn Ford, Michael Skirpan, Jeffrey Bigham
 
 <div class="projects-item">
   <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/peerdea.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/peerdea.jpg' alt="Screenshots of the Peerdea app, showing a work-in-progress post with a sketch of an interior space and a feedback form with I like and I wish prompts">
   </div>
 <div class="des" markdown="1">
 
@@ -222,12 +222,12 @@ Yasmine Kotturi, Jenny Yu, Pranav Khadpe, Harvey Zheng, Erin Gatz, Sarah Fox, Ch
  
 
 <div class="des-bar">
-   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
-   <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy"></i> <span>Copy BibTeX</span></a> -->
-   <a href="/files/Kotturi_etal_CSCW24_Peerdea_Camera_Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-   <a href="https://dl.acm.org/doi/10.1145/3637384" target="_blank"><i class="fas fa-link"></i> DOI </a>
-   <a href="https://peerdea.app" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-   <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+   <!-- <a href="#" class="copy-bib"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTex</span> </a> -->
+   <!-- <a href="#" class="copy-bib" id="copyBibLink"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTeX</span></a> -->
+   <a href="/files/Kotturi_etal_CSCW24_Peerdea_Camera_Ready.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+   <a href="https://dl.acm.org/doi/10.1145/3637384" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+   <a href="https://peerdea.app" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+   <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
  </div>
 </div>
 </div>
@@ -246,7 +246,7 @@ championed successes, and provided critical mediation for co-design when partici
 implicated.
 </div>
 
-<textarea id="bibtexText" style="opacity: 0; position: absolute; top: -9999px;">
+<textarea id="bibtexText" aria-hidden="true" tabindex="-1" style="opacity: 0; position: absolute; top: -9999px;">
 @article{kotturi2024peerdea,
   title={Peerdea: Co-Designing a Peer Support Platform with Creative Entrepreneurs},
   author={Kotturi, Yasmine and Yu, Jenny and Khadpe, Pranav, and Zheng, Harvey, and Gatz, Erin and Fox, Sarah E and Kulkarni, Chinmay},
@@ -262,7 +262,7 @@ implicated.
 ----
 <div class="projects-item">
 <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/storyboard_26.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/storyboard_26.jpg' alt="Hand-drawn six-panel storyboard in which an entrepreneur named Luca finds a video on his community center website about using AI to create branded content images">
   </div>
 
 <div class="des" markdown="1">
@@ -272,11 +272,11 @@ implicated.
 Quentin Romero Lauro, Jeffrey P. Bigham, Yasmine Kotturi
 
 <div class="des-bar">
-  <!-- <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe"></i> Project website </a> -->
-  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
-  <a href="https://arxiv.org/pdf/2407.21404" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3678884.3681895" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+  <!-- <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a> -->
+  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTex</span> </a> -->
+  <a href="https://arxiv.org/pdf/2407.21404" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3678884.3681895" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
 </div>
 
 </div>
@@ -294,7 +294,7 @@ of use in a social context.
 ----
 <div class="projects-item">
 <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk3.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk3.jpg' alt="Yasmine and Glenn working side by side on a laptop">
   </div>
 
 <div class="des" markdown="1">
@@ -304,12 +304,12 @@ of use in a social context.
 Yasmine Kotturi and Julie Hui (shared first authorship), TJ Johnson, Lutalo Sanifu, Tawanna Dillahunt
 
 <div class="des-bar">
-  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
-  <a href="/files/Kotturi_Hui_etal_CSCW_2024_Future_Proofing_Camera_Ready.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/10.1145/3641017" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-  <a href="https://www.youtube.com/watch?v=WVLfN_n2pmU" target="_blank"><i class="fab fa-youtube"></i> Video </a>
-  <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTex</span> </a> -->
+  <a href="/files/Kotturi_Hui_etal_CSCW_2024_Future_Proofing_Camera_Ready.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/10.1145/3641017" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+  <a href="https://www.youtube.com/watch?v=WVLfN_n2pmU" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Video </a>
+  <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
 </div>
 
 </div>
@@ -339,7 +339,7 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 
 <div class="projects-item">
 <div class="thumb thumb--frame">
-    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk.jpg' alt="">
+    <img loading="lazy" decoding="async" src='/images/thumbs/tech-help-desk.jpg' alt="Glass office door with the words Tech Help Desk">
   </div>
 
 <div class="des" markdown="1">
@@ -349,12 +349,12 @@ We discuss ongoing challenges, such as rethinking when longevity should and shou
 Yasmine Kotturi, TJ Johnson, Michael Skirpan, Sarah E Fox, Jeffrey P Bigham, Amy Pavel
 
 <div class="des-bar">
-  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy"></i> <span>Copy BibTex</span> </a> -->
-  <a href="/files/chi22b-sub2264-cam-i16.pdf" target="_blank"><i class="fas fa-link"></i> PDF </a>
-  <a href="https://dl.acm.org/doi/abs/10.1145/3491102.3517708" target="_blank"><i class="fas fa-link"></i> DOI </a>
-  <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe"></i> Project website </a>
-  <a href="https://www.youtube.com/watch?v=f2ZHgbkzfbE" target="_blank"><i class="fab fa-youtube"></i> Video </a>
-  <a href="#"  class="show-abstract"><i class="fas fa-quote-left"></i> Abstract </a>
+  <!-- <a href="#" class="copy-bib"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy BibTex</span> </a> -->
+  <a href="/files/chi22b-sub2264-cam-i16.pdf" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> PDF </a>
+  <a href="https://dl.acm.org/doi/abs/10.1145/3491102.3517708" target="_blank"><i class="fas fa-link" aria-hidden="true"></i> DOI </a>
+  <a href="https://www.forge.community/services/tech-help-desk" target="_blank"><i class="fas fa-globe" aria-hidden="true"></i> Project website </a>
+  <a href="https://www.youtube.com/watch?v=f2ZHgbkzfbE" target="_blank"><i class="fab fa-youtube" aria-hidden="true"></i> Video </a>
+  <a href="#"  class="show-abstract"><i class="fas fa-quote-left" aria-hidden="true"></i> Abstract </a>
  </div>
 </div>
 </div>
@@ -390,31 +390,31 @@ Thank you to the supporters of my work:
 </div>
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/cra-logo.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/cra-logo.png' width="100" alt="Computing Research Association">
 </div>
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/UMBC-seal.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/UMBC-seal.png' width="100" alt="UMBC">
 </div>
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/NSF.png' width="100" >
+<img loading="lazy" decoding="async" src='/images/NSF.png' width="100" alt="National Science Foundation">
 </div>
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/etsy-logo.png' width="105">
+<img loading="lazy" decoding="async" src='/images/etsy-logo.png' width="105" alt="Etsy">
 </div>
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/insta-logo.png' width="50" >
+<img loading="lazy" decoding="async" src='/images/insta-logo.png' width="50" alt="Instagram">
 </div>
 
 
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/S_scholars_logo-color.jpeg' width="200">
+<img loading="lazy" decoding="async" src='/images/S_scholars_logo-color.jpeg' width="200" alt="Siebel Scholars">
 </div>
 <div class="item">
-<img loading="lazy" decoding="async" src='/images/waim.png' >
+<img loading="lazy" decoding="async" src='/images/waim.png' alt="The Work in the Age of Intelligent Machines Research Coordination Network">
 </div>
 </div>
 

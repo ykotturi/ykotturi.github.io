@@ -16,10 +16,10 @@ author_profile: true
     </p>
     <div class="software-links">
       <a href="https://www.npmjs.com/package/tokenwise-tracker" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fab fa-npm"></i> View on npm
+        <i class="fab fa-npm" aria-hidden="true"></i> View on npm
       </a>
       <a href="https://medium.com/@chhayaketul13/tokenwise-tracker-effortless-openai-cost-monitoring-for-developers-98f333a9161d" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fab fa-medium"></i> Read blog post
+        <i class="fab fa-medium" aria-hidden="true"></i> Read blog post
       </a>
     </div>
   </div>
@@ -34,13 +34,13 @@ author_profile: true
     </p>
     <div class="software-links">
       <a href="https://bizchat-io.vercel.app/" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fas fa-globe"></i> Visit website
+        <i class="fas fa-globe" aria-hidden="true"></i> Visit website
       </a>
       <a href="https://github.com/ykotturi/bizchat/" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fab fa-github"></i> View on GitHub (coming soon)
+        <i class="fab fa-github" aria-hidden="true"></i> View on GitHub (coming soon)
       </a>
       <a href="https://ykotturi.github.io/files/CHI_WORK_Demo_2025_Camera_Ready.pdf" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fas fa-file-pdf"></i> Read paper
+        <i class="fas fa-file-pdf" aria-hidden="true"></i> Read paper
       </a>
     </div>
   </div>
@@ -55,13 +55,13 @@ author_profile: true
     </p>
     <div class="software-links">
       <a href="https://peerdea.app/" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fas fa-globe"></i> Visit website
+        <i class="fas fa-globe" aria-hidden="true"></i> Visit website
       </a>
       <a href="https://github.com/ykotturi/peerdea" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fab fa-github"></i> View on GitHub
+        <i class="fab fa-github" aria-hidden="true"></i> View on GitHub
       </a>
       <a href="https://dl.acm.org/doi/pdf/10.1145/3637384" target="_blank" rel="noopener noreferrer" class="software-link">
-        <i class="fas fa-file-pdf"></i> Read paper
+        <i class="fas fa-file-pdf" aria-hidden="true"></i> Read paper
       </a>
     </div>
   </div>

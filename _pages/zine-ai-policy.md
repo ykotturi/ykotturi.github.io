@@ -10,10 +10,11 @@ author_profile: true
   
   <p style="margin: 10px 0 20px 0; font-weight: 500;">Explore the interactive digital zine below by clicking on the pages to advance, as if you were flipping through a paper booklet.</p>
   
-  <a class="zine-fullscreen-btn" href="https://www.figma.com/proto/eEUvwzJrp4hbVP7SK6DLia/-FINAL--AI-Policy-Zine?page-id=595%3A2&node-id=760-1741&p=f&viewport=-1473%2C-6693%2C0.56&t=oeCRr6ZcwjH4YOpK-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=760%3A1741" target="_blank" rel="noopener noreferrer"><i class="fas fa-expand" style="margin-right: 8px;"></i>Open zine full screen</a>
+  <a class="zine-fullscreen-btn" href="https://www.figma.com/proto/eEUvwzJrp4hbVP7SK6DLia/-FINAL--AI-Policy-Zine?page-id=595%3A2&node-id=760-1741&p=f&viewport=-1473%2C-6693%2C0.56&t=oeCRr6ZcwjH4YOpK-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=760%3A1741" target="_blank" rel="noopener noreferrer"><i class="fas fa-expand" style="margin-right: 8px;" aria-hidden="true"></i>Open zine full screen</a>
   
   <div class="figma-embed-wrapper">
     <iframe 
+      title="Interactive digital zine: Student-Driven AI Policy Recommendations"
       style="border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 8px;" 
       width="100%" 
       height="800" 
@@ -27,12 +28,12 @@ author_profile: true
   </div>
   
   <div class="archive-notice">
-    <i class="fas fa-archive" style="margin-right: 8px;"></i>
+    <i class="fas fa-archive" style="margin-right: 8px;" aria-hidden="true"></i>
     <strong>Archived at UMBC Library:</strong> This zine has been archived in both digital and physical copy in the <a href="https://lib.guides.umbc.edu/c.php?g=1475372&p=11187429" target="_blank" rel="noopener noreferrer">UMBC Albin O. Kuhn Library & Gallery archive</a>.
   </div>
   
   <div class="paper-copy-notice">
-    <i class="fas fa-book" style="margin-right: 8px;"></i>
+    <i class="fas fa-book" style="margin-right: 8px;" aria-hidden="true"></i>
     <strong>Paper copies available:</strong> If you're on campus at UMBC, stop by the lab to pick up a paper copy!
   </div>
   
