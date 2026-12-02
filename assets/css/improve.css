@@ -492,3 +492,27 @@ display: none;
         margin-left: 0;
     }
 }
+/* Header: keep the menu (hamburger) button beside the lab logo instead of on top of it */
+.greedy-nav .visible-links {
+    order: 1;
+}
+.greedy-nav .site-logo {
+    order: 2;
+}
+.greedy-nav > button {
+    order: 3;
+    position: static;
+    flex-shrink: 0;
+    align-self: center;
+    height: 44px;
+    width: 44px;
+    margin-left: 12px;
+    padding: 0 10px;
+    border-radius: 6px;
+}
+.greedy-nav > button.hidden {
+    display: none;
+}
+.greedy-nav .hidden-links {
+    order: 4;
+}
